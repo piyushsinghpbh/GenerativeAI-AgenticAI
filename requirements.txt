@@ -1,0 +1,55 @@
+#Langchain Core
+langchain
+langchain-core
+
+#OpenAi-integration
+langchain-openai
+openai
+
+#anthropic integration
+langchain-anthropic
+
+#google gemini
+langchain-google-genai
+google-generativeai
+
+#Huggingface integration
+langchain-huggingface
+transformers
+huggingface-hub
+
+
+#Environtment properties manage
+python-dotenv
+
+
+#Machine learning and data processing
+numpy
+scikit-learn
+streamlit
+
+#groq integration
+langchain-groq
+
+
+grandalf
+
+
+langchain-community
+
+beautifulsoup4
+
+
+langchain_experimental
+
+#Vector database integration
+langchain-chroma
+pypdf
+
+
+wikipedia
+
+youtube-transcript-api
+
+faiss-cpu
+tiktoken
