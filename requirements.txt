@@ -1,0 +1,10 @@
+langchain-core
+langchain-community
+pydantic
+ddgs
+langchain-experimental
+
+langchain-groq
+
+langchain-classic
+langchain
